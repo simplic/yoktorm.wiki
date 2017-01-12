@@ -1,1 +1,1 @@
-Visit us on https://simplic.biz
+Visit us on https://simplic.biz and take a look at our other open source projects.
