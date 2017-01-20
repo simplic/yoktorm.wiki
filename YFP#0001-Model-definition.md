@@ -20,4 +20,16 @@ and to be as fast as possible on execution time.
 
 # Usage
 
+To declare a model definition a simple interface must be written. For example:
+
+```csharp
+public interface IBook
+{
+    string Title { get; set; }
+    string Author { get; set; }
+}
+```
+
 #References to other YPFs
+
+- Register model definition in a yoktorm database context.
