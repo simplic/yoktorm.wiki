@@ -8,7 +8,7 @@ Yoktorm is a lightweight, felxible and fast orm for the .net.
 ## YFP
 
 Yoktorm feature proposal (YFP) is a short paper, which describes a requested feature and how it might be implemented.
-All YFP wiki pages should start with `YFP #0000 ...`. A YFP contains the following topics:
+All YFP wiki pages should start with `YFP #0000 ...`. A YFP contains the following points:
 
 1. Unique number
 2. Topic
